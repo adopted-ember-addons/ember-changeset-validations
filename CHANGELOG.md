@@ -1,5 +1,18 @@
 # Changelog
 
+## Release (2026-12-15)
+
+* ember-changeset-validations 5.0.1 (patch)
+
+#### :house: Internal
+* `ember-changeset-validations`
+  * [#386](https://github.com/adopted-ember-addons/ember-changeset-validations/pull/386) ci(publish): publish to npm through OIDC trusted publishing ([@josephdsumner](https://github.com/josephdsumner))
+  * [#382](https://github.com/adopted-ember-addons/ember-changeset-validations/pull/382) format changelog with prettier ([@SergeAstapov](https://github.com/SergeAstapov))
+
+#### Committers: 2
+- Joseph Sumner Temple ([@josephdsumner](https://github.com/josephdsumner))
+- Sergey Astapov ([@SergeAstapov](https://github.com/SergeAstapov))
+
 ## Release (2025-04-29)
 
 - ember-changeset-validations 5.0.0 (major)
